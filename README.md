@@ -2,6 +2,8 @@
 
 This project is a Flutter internship assignment implementing a complete signup flow with multiple signup methods, form validation, and a user details view.
 
+App Demo & Screenshots: https://drive.google.com/drive/folders/1f_PeuINL-F79LS2JHgzuaIgjvncgtQSy
+
 ## 📌 Assignment Objective
 
 Build a Flutter application with:
